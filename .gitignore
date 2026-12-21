@@ -1,0 +1,16 @@
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Môi trường ảo & Dependencies
+.venv/
+venv/
+env/
+node_modules/
+__pycache__/
+*.pyc
+
+# File cấu hình nhạy cảm & IDE
+.env
+.vscode/
+.idea/
